@@ -1,5 +1,4 @@
-# Turso-en-ligne-Django
-Guide de connexion d'une bd en ligne a un projet local
+
 # 🚀 Connecter Django à Turso
 
 Ce guide explique comment connecter une application **Django** à une base de données **Turso (libSQL)** en utilisant le tableau de bord Turso en ligne.
